@@ -2,7 +2,7 @@
 
 Django 1.6
 
-MySQL
+PostgreSQL
 
 Django-tastypie
 
