@@ -1,13 +1,13 @@
 Models
 ======
 
-- [ ] users
+users
 * nickname
 * email
 * password
 * avatar
 
-- [ ] events
+events
 * title
 * content
 * image
@@ -21,29 +21,29 @@ Models
 * is_public
 * is_deleted
 
-- [ ] org
+org
 * name
 * content
 * owner
 
-- [ ] subscribe
+subscribe
 * event
 * user
 
-- [ ] org_member
+org_member
 * org
 * user
 
-- [ ] org_follower
+org_follower
 * org
 * user
 
-- [ ] comment
+comment
 * event
 * user
 * created_at
 * reply_to
 
-- [ ] event_like
+event_like
 * event
 * user
