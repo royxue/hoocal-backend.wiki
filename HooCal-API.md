@@ -1,12 +1,24 @@
 API
 ===
 
+## Auth ##
+
 |	Method	|	Path									|	Used for					|
 |-----------|-------------------------------------------|-------------------------------|
 |	POST	|	/auth/									|	Login						|
+
+## User register and search ##
+
+|	Method	|	Path									|	Used for					|
+|-----------|-------------------------------------------|-------------------------------|
 |	POST	|	/user/									|	Create user					|
 |	GET		|	/user/?params							|	Fetch user					|
 |	GET 	|	/user/:user_id							|	Get user					|
+
+## Self information ##
+
+|	Method	|	Path									|	Used for					|
+|-----------|-------------------------------------------|-------------------------------|
 |	GET		|	/self/									|	Get self info				|
 |	PUT		|	/self/									|	Edit info					|
 |	GET 	|	/self/subscribe/?params					|	Fetch self subscribes		|
@@ -15,6 +27,11 @@ API
 |	GET		|	/self/group/?params						|	Fetch self groups			|
 |	POST	|	/self/group/							|	Create group invation		|
 |	DELETE	|	/self/group/:group_id					|	Quit group					|
+
+## Event ##
+
+|	Method	|	Path									|	Used for					|
+|-----------|-------------------------------------------|-------------------------------|
 |	GET		|	/event/?params							|	Fetch events				|
 |	GET		|	/event/:event_id						|	Get event					|
 |	POST	|	/event/									|	Create event				|
@@ -26,6 +43,11 @@ API
 |	GET 	|	/event/:event_id/comment/?params		|	Fetch comments				|
 |	POST	|	/event/:event_id/comment/				|	Leave comment				|
 |	DELETE	|	/event/:event_id/comment/:comment_id	|	Remove comment				|
+
+## Org ##
+
+|	Method	|	Path									|	Used for					|
+|-----------|-------------------------------------------|-------------------------------|
 |	GET		|	/org/?params							|	Fetch orgs					|
 |	GET		|	/org/:org_id							|	Get org info				|
 |	POST	|	/org/									|	Create org					|
@@ -34,6 +56,16 @@ API
 |	POST	|	/org/member/							|	Add member					|
 |	DELETE	|	/org/member/:user_id					|	Remove member				|
 |	GET		|	/org/event/?params						|	Fetch group events			|
+
+## Tag ##
+
+|	Method	|	Path									|	Used for					|
+|-----------|-------------------------------------------|-------------------------------|
 |	GET		|	/tag/?params							|	Fetch tags					|
+
+## Utils ##
+
+|	Method	|	Path									|	Used for					|
+|-----------|-------------------------------------------|-------------------------------|
 |	GET		|	/util/									|	Get util version, list		|
 |	POST	|	/util/create_media						|	Upload image, return url	|
