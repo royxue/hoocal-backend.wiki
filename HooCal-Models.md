@@ -17,7 +17,7 @@ events
 * start_time
 * end_time
 * tag
-* org # 这里考虑单独写一个表出来吧, 因为可能会存在event没有org的情况.
+* org (允许Null)
 * is_public
 * is_deleted
 
