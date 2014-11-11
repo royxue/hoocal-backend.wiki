@@ -2,7 +2,7 @@ Models
 ======
 
 users
-* nickname
+* username
 * email
 * password
 * avatar
