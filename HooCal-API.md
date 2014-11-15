@@ -52,10 +52,10 @@ API
 |	GET		|	/hoocal/org/:org_id							|	Get org info				| 					|
 |	POST	|	/hoocal/org/								|	Create org					| 					|
 |	PUT		|	/hoocal/org/:org_id							|	Edit org info				| 					|
-|	GET		|	/hoocal/org/member/?params					|	Fetch members				| 					|	
-|	POST	|	/hoocal/org/member/							|	Add member					| 					|
-|	DELETE	|	/hoocal/org/member/:user_id					|	Remove member				| 					|
-|	GET		|	/hoocal/org/event/?params					|	Fetch group events			| 					|
+|	GET		|	/hoocal/org/:org_id/member/?params					|	Fetch members				| 					|	
+|	POST	|	/hoocal/org/:org_id/member/							|	Add member					| 					|
+|	DELETE	|	/hoocal/org/:org_id/member/:user_id					|	Remove member				| 					|
+|	GET		|	/hoocal/org/:org_id/event/?params					|	Fetch group events			| 					|
 
 ## Tag ##
 
